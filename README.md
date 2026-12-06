@@ -484,23 +484,3 @@ torch.onnx.export(
 ```
 
 ---
-
-## 11. Citation & License
-
-If you use this codebase, architecture, or pretrained CPU models in your academic or clinical research, please cite:
-
-```bibtex
-@article{dey2026repfagan,
-  title   = {Rep-FAGAN: Structural Re-Parameterizable Frequency-Aware Generative Adversarial Networks for Real-Time CPU-Deployable Cross-Modality 2.5D Brain MRI Synthesis},
-  author  = {Dey, Sourish and Dutta, Arunima},
-  year    = {2026},
-  note    = {Implementation and ONNX CPU weights: [https://github.com/sourishdey2005/Rep-FAGAN-2.5D-MRI](https://github.com/sourishdey2005/Rep-FAGAN-2.5D-MRI)}
-}
-
-```
-
-This project is released under the **MIT License** — see [`LICENSE`](https://www.google.com/search?q=LICENSE) for full details.
-
-```
-
-```
