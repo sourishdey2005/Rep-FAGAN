@@ -42,7 +42,8 @@ Existing deep learning synthesis models face a fundamental deployment bottleneck
 ---
 
 ## 2. Core Architectural Innovations
-<img width="1376" height="768" alt="768aff74-4e7f-4e2d-b44e-af5904c6569d" src="https://github.com/user-attachments/assets/4bf2e2b8-aea6-40b1-9044-7f0ff905feed" />
+<img width="1677" height="938" alt="91cd0d8f-b713-4c82-bf84-c650d47fc0de" src="https://github.com/user-attachments/assets/19db1ea2-19bb-4960-9924-634fc85d5869" />
+
 
 1. **2.5D Volumetric Tri-Slice Residual Conditioning ($[z-1, z, z+1]$):**
    Encodes immediate superior and inferior anatomical neighbors alongside the target axial plane, suppressing inter-slice $z$-axis jitter (`Z-Consistency Error = 0.01023`) without the $\mathcal{O}(D^3)$ memory overhead of 3D convolutions.
