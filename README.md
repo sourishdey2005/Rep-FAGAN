@@ -43,6 +43,15 @@ Existing deep learning synthesis models face a fundamental deployment bottleneck
 
 ## 2. Core Architectural Innovations
 <img width="1677" height="938" alt="91cd0d8f-b713-4c82-bf84-c650d47fc0de" src="https://github.com/user-attachments/assets/19db1ea2-19bb-4960-9924-634fc85d5869" />
+<img width="4600" height="4711" alt="matrix_5x5_25d_context_and_augmentations" src="https://github.com/user-attachments/assets/651eae0c-8ed0-43f7-946b-fb0ab4c23107" />
+<img width="4398" height="4560" alt="matrix_5x5_rep_fagan_predictions_cohort" src="https://github.com/user-attachments/assets/8cab2e56-9b49-4fab-aa46-9a40f1200d1c" />
+<img width="4005" height="1912" alt="orthogonal_z_continuity_vol_7" src="https://github.com/user-attachments/assets/46f836be-2eaa-4bdb-91ae-d3ca89db114d" />
+<img width="4620" height="2361" alt="qualitative_synthesis_vol_15_slice_37" src="https://github.com/user-attachments/assets/b93b5ad2-c6dd-4be9-a2f9-0760d7845bc0" />
+<img width="5397" height="1200" alt="segmentation_overlay_vol_16_slice_56" src="https://github.com/user-attachments/assets/84a40330-3575-4d91-a89a-b38d12a66b81" />
+<img width="2010" height="1620" alt="chart_segmentation_pr_curves" src="https://github.com/user-attachments/assets/3f27c960-ad18-43b3-a6a3-63f66bd5053c" />
+<img width="2129" height="1530" alt="chart_tumor_vs_whole_psnr_scatter" src="https://github.com/user-attachments/assets/0d42f049-c82d-482a-be88-ba6127b3372f" />
+<img width="4295" height="1330" alt="chart_synthesis_metrics_bar" src="https://github.com/user-attachments/assets/248db418-bbc8-48f7-906c-e19d7fa13690" />
+
 
 
 1. **2.5D Volumetric Tri-Slice Residual Conditioning ($[z-1, z, z+1]$):**
